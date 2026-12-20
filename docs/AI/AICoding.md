@@ -657,7 +657,7 @@ mcp 服务器范围：
 claude mcp add dm-mcp --scope project -e JAVA_HOME=G:environmentJavajdk1.8.0_361 -- npx -y dm-mcp-server
 ~~~
 
-**配置项目安装**：项目根目录下新建 `.mcp.json` 文件。启动 Claude 会提示是否应用该 mcp。
+**配置项目安装**：项目根目录下新建 `.mcp.json` 文件。启动 Claude 会提示是否应用该 mcp。可以问 cc 需要怎么配置 mcp。
 
 ~~~json
 {
@@ -675,3 +675,8 @@ claude mcp add dm-mcp --scope project -e JAVA_HOME=G:environmentJavajdk1.8.0_361
 
 ![image-20261111104033871](C:\Users\lenovo\AppData\Roaming\Typora\typora-user-images\image-20261111104033871.png)
 
+
+
+## ccswitch
+
+[CC Switch 官方地址](https://ccswitch.io/zh/)

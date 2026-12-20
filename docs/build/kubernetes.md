@@ -183,6 +183,15 @@ curl -sfL https://rancher-mirror.rancher.cn/k3s/k3s-install.sh | INSTALL_K3S_MIR
 ~~~
 
 
+~~~bash
+# 注册为 node 节点（两台服务器的时间要一致）
+curl -sfL https://rancher-mirror.rancher.cn/k3s/k3s-install.sh | INSTALL_K3S_MIRROR=cn K3S_URL=https://192.168.125.157:6443 K3S_TOKEN="K10fd37f196a1e2208673aaf40f69f51588d86e3b3bf3e1804049f2f756456446de::server:2e79ee647a6a6fc8b503e52a65ebf4b6" sh -
+
+~~~
+
+
+
+
 
 
 
